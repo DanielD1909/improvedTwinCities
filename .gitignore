@@ -1,3 +1,7 @@
 KMSP/buildings_index.json
 KMSP/buildings.json
 KMSP/KMSP.pmtiles
+*.zip
+old/KMSP/buildings_index.json
+old/KMSP/KMSP.pmtiles
+old/KMSP/buildings.json
