@@ -1,0 +1,22 @@
+{
+    "id": "KMSP",
+    "name": "The Twin Cities",
+    "description": "Minneapolis-St. Paul and St. Cloud",
+    "version": "2.0.1",
+    "author": {
+		"name": "DanielD1909",
+		"url": "https://github.com/DanielD1909"
+	},
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/DanielD1909/improvedTwinCities"
+	},
+	"keywords": [
+		"subway-builder"
+	],
+	"subwayBuilderVersion": ">=1.4.21",
+	"dependencies": {
+	  "subway-builder": ">=1.4.21"
+	}
+}
